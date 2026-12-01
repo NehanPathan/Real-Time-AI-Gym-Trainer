@@ -96,4 +96,4 @@ This is a learning and demonstration project. Camera-based pose estimates can be
 
 ## License
 
-No license has been added yet. Please contact the project owner before reusing or redistributing the code or bundled assets.
+This project is available under the MIT License. See [LICENSE](LICENSE) for the full terms.
