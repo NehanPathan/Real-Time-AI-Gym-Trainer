@@ -94,6 +94,4 @@ The camera is accessed through the browser using WebRTC. Your browser may ask fo
 
 This is a learning and demonstration project. Camera-based pose estimates can be affected by lighting, camera angle, clothing, and how much of the body is visible. Use the feedback as a helpful guide, listen to your body, and choose movements that are right for you.
 
-## License
-
-This project is available under the MIT License. See [LICENSE](LICENSE) for the full terms.
+Thanks for stopping by! We hope this project gives you a useful starting point for exploring pose tracking, workout apps, and friendly AI coaching. Keep moving, keep learning, and have fun building.
