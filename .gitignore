@@ -1,0 +1,27 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+**/.streamlit/secrets.toml
+
+# Local app data and generated files
+MainApp/data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Historical tutorial snapshots kept locally, not part of the runnable app
+MainApp/services/tutorial-info/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
